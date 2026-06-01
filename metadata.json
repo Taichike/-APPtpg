@@ -1,0 +1,6 @@
+{
+  "name": "写作助手 Pro",
+  "description": "写作助手 Pro 是一款面向小说、短篇和专栏创作者的移动端多功能智能写作工具。支持多卷多章结构、AI大纲与智能纠错、多款世界观可视化脑图以及全书打包导出等功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
